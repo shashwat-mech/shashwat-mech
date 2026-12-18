@@ -8,15 +8,14 @@ Mechanical Engineering Undergraduate at SVNIT,Surat
 ### Technical Skills
 - **CAD:** Solidworks
 - **Simulation:** ANSYS(learning)
-- **Programming:** MATLAB(learning)
-                 HTML(learning)
+- **Programming:** MATLAB(learning),HTML(learning)
 
 
 ### Currently learning
-- Advanced Solidworks
+- Solidworks - 3D Modelling and Assemblies
 - MATLAB
 - HTML
 - AMSYS
 
 ### Connect With Me
-- Github: https://github.com?shashwat-mech
+- Github: https://github.com/shashwat-mech
