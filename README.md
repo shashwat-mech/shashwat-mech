@@ -15,7 +15,7 @@ Mechanical Engineering Undergraduate at SVNIT,Surat
 - Solidworks - 3D Modelling and Assemblies
 - MATLAB
 - HTML
-- AMSYS
+- ANSYS
 
 ### Connect With Me
 - Github: https://github.com/shashwat-mech
