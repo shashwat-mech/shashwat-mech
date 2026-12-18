@@ -1,16 +1,22 @@
-## Hi there 👋
+### HI👋 I'm Shashwat Sahu
+Mechanical Engineering Undergraduate at SVNIT,Surat
 
-<!--
-**shashwat-mech/shashwat-mech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+###About me:
+-Currently pursuing B.Tech in Mechanical Engineering.
+-Exploring CAD modelling and engineering simulation
 
-Here are some ideas to get you started:
+###Technical Skills
+-CAD:Solidworks
+-Simulation:ANSYS(learning)
+-Programming:MATLAB(learning)
+            :HTML(learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+###Currently learning
+-Advanced Solidworks
+-MATLAB
+-HTML
+-AMSYS
+
+###Connect With Me
+- Github: https://github.com?shashwat-mech
